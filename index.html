@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romina Solución Digital Pro | Imperio Digital</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        /* --- VARIABLES DE MARCA --- */
+        :root {
+            --bg-deep: #020205;
+            --accent-blue: #00D2FF;
+            --accent-purple: #9D50BB;
+            --text-main: #FFFFFF;
+            --text-dim: #A0A0A5;
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        /* --- RESET Y BASE --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- FONDO ANIMADO --- */
+        .background-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 10% 20%, rgba(0, 210, 255, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(157, 80, 187, 0.08) 0%, transparent 40%);
+            z-index: -1;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            line-height: 1.1;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 15px rgba(0, 210, 255, 0.2));
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            color: var(--text-dim);
+            max-width: 800px;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        /* --- BOTONES --- */
+        .btn-nexus {
+            position: relative;
+            padding: 18px 45px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: white;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: linear-gradient(45deg, var(--accent-blue), var(--accent-purple));
+            border-radius: 50px;
+            overflow: hidden;
+            transition: 0.4s;
+            box-shadow: 0 10px 30px rgba(0, 210, 255, 0.3);
+            display: inline-block;
+        }
+
+        .btn-nexus:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(157, 80, 187, 0.5);
+            letter-spacing: 3px;
+        }
+
+        /* --- GRID DE DIVISIONES --- */
+        .grid-section {
+            padding: 100px 5%;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            margin-bottom: 60px;
+        }
+
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 50px 30px;
+            backdrop-filter: blur(12px);
+            transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .card:hover {
+            background: rgba(255, 255, 255, 0.07);
+            border-color: var(--accent-blue);
+            transform: translateY(-10px);
+        }
+
+        .card-icon {
+            width: 40px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent-blue), var(--accent-purple));
+            border-radius: 2px;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--accent-blue);
+            font-size: 1.5rem;
+        }
+
+        .card p {
+            color: var(--text-dim);
+            font-size: 0.95rem;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            padding: 80px 20px;
+            text-align: center;
+            border-top: 1px solid var(--glass-border);
+        }
+
+        .footer-text {
+            color: #444;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .hero { padding: 40px 15px; }
+            .hero h1 { font-size: 2.8rem; }
+            .grid-section { padding: 60px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="background-glow"></div>
+
+    <header class="hero">
+        <div data-aos="zoom-out" data-aos-duration="1200">
+            <h1 id="main-title">ROMINA<br>SOLUCIÓN DIGITAL PRO</h1>
+            <p>Arquitectura de Imperios Digitales: Modelos de Activos Ligeros, Automatización Inteligente y Ecosistemas de Alta Escalabilidad.</p>
+            <a href="https://t.me/+q09oO53klO5iYjYx" target="_blank" class="btn-nexus">Únete a mi Ecosistema</a>
+        </div>
+    </header>
+
+    <section id="proyectos" class="grid-section">
+        <h2 class="section-title" data-aos="fade-up">Divisiones del Holding</h2>
+        <div class="cards-container">
+            
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-icon"></div>
+                <h3>Edu-Tech Pro</h3>
+                <p>Especialización en Trading, eCommerce y Network Marketing bajo modelos de revenue share estratégicos y formación de alto nivel.</p>
+            </div>
+
+            <div class="card" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-icon"></div>
+                <h3>Capacitación Corp</h3>
+                <p>Consultoría y programas de transformación para empresas, optimizando procesos mediante revolución digital y eficiencia operativa.</p>
+            </div>
+
+            <div class="card" data-aos="fade-up" data-aos-delay="300">
+                <div class="card-icon"></div>
+                <h3>Arbitraje Digital</h3>
+                <p>Gestión estratégica de activos digitales y preventas de alto rendimiento con márgenes optimizados para el mercado global.</p>
+            </div>
+
+            <div class="card" data-aos="fade-up" data-aos-delay="400">
+                <div class="card-icon"></div>
+                <h3>Red de Afiliados</h3>
+                <p>Estructura de participación y comisiones en cascada basada en servicios reales y expansión internacional ética.</p>
+            </div>
+
+            <div class="card" data-aos="fade-up" data-aos-delay="500">
+                <div class="card-icon"></div>
+                <h3>Economía Token</h3>
+                <p>Sistema interno de incentivos, recompensas y membresías privadas diseñado para la sostenibilidad del ecosistema digital.</p>
+            </div>
+
+        </div>
+        <div style="text-align: center; margin-top: 50px;" data-aos="fade-up">
+            <a href="https://t.me/+q09oO53klO5iYjYx" target="_blank" class="btn-nexus">Acceso Directo vía Telegram</a>
+        </div>
+    </section>
+
+    <footer>
+        <p class="footer-text">© 2026 NEXUS SOVEREIGN HOLDING | DISEÑADO POR ROMINA SOLUCIÓN DIGITAL PRO</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        document.addEventListener('mousemove', (e) => {
+            const title = document.getElementById('main-title');
+            const x = (window.innerWidth / 2 - e.pageX) / 40;
+            const y = (window.innerHeight / 2 - e.pageY) / 40;
+            title.style.transform = `translateX(${x}px) translateY(${y}px)`;
+        });
+    </script>
+</body>
+</html>
